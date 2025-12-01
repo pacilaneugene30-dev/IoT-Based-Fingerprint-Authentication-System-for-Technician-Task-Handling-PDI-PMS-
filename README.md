@@ -1,0 +1,2 @@
+# IoT-Based-Fingerprint-Authentication-System-for-Technician-Task-Handling-PDI-PMS-
+This document outlines a student project from the University of Science and Technology of Southern Philippines (USTP) developed by Eugene Adarne Pacilan for the Bachelor of Science in Autotronics Technology program. The project aims to replace manual, paper-based identification forms in automotive workshops with a digital, biometric solution.
